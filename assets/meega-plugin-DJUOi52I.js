@@ -1,0 +1,1 @@
+export{b as phoneAbout,x as shareText}from"./main-app-BI7flEeB.js";
