@@ -1,0 +1,1 @@
+export{c as collectSpend}from"./main-app-i-wbsyh_.js";

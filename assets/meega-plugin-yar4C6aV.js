@@ -1,0 +1,1 @@
+export{b as openLink,x as phoneAbout,S as shareText}from"./main-app-i-wbsyh_.js";

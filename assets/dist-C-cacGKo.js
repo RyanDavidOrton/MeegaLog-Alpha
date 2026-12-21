@@ -1,0 +1,1 @@
+export{ot as Capacitor,ct as CapacitorHttp,mt as registerPlugin}from"./main-app-i-wbsyh_.js";
