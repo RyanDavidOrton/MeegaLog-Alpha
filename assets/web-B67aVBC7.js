@@ -1,1 +1,0 @@
-import{ft as e}from"./main-app-i-wbsyh_.js";var t=class extends e{async recognizeText(){throw this.unimplemented(`On-device OCR text recognition is not implemented on web. Use iOS or Android.`)}async getSupportedLanguages(){return{languages:[]}}async isSupported(){return{supported:!1}}async getPluginVersion(){return{version:`web`}}};export{t as OcrWeb};

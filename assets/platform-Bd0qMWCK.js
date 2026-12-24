@@ -1,0 +1,1 @@
+import{t as e}from"./dist-BH2r6G2e.js";var t=()=>e.isNativePlatform();export{t};

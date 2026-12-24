@@ -1,1 +1,0 @@
-export{c as collectSpend}from"./main-app-BI7flEeB.js";

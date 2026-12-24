@@ -1,1 +1,0 @@
-export{at as Capacitor,st as CapacitorHttp,pt as registerPlugin}from"./main-app-BI7flEeB.js";

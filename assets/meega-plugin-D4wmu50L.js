@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-9C0vUP4u.js";import{o as t}from"./dist-BH2r6G2e.js";var n=e({openLink:()=>o,phoneAbout:()=>i,shareText:()=>a}),r=t(`Meega`),i=()=>r.about(),a=(e,t)=>r.shareText({title:e,text:t}),o=e=>r.openLink({url:e});export{n,r as t};

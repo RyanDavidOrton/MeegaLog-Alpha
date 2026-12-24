@@ -1,0 +1,1 @@
+var e={},t=t=>{e=t&&typeof t==`object`?t:{}},n=()=>e,r=t=>t.ai.key?t.ai:e.gemini?{...t.ai,provider:`gemini`,key:e.gemini}:t.ai,i=t=>t.usdaKey||e.usda||``,a=t=>t.drive.clientId.trim()||e.drive||``;export{i as a,t as i,a as n,n as r,r as t};
